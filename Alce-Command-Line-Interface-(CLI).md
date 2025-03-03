@@ -1,5 +1,3 @@
-# Alce Command Line Interface
-
 ### Table of Contents
 
 1. [Introduction](#Introduction)
