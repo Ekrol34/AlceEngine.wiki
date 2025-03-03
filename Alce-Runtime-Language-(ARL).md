@@ -1,4 +1,3 @@
-# Alce Runtime Language (ARL)
 ARL is a lightweight, human-readable command language designed for dynamic scene development and modification during runtime. It allows you to make real-time changes without the need for recompilation, streamlining iterative workflows in applications such as game development or interactive simulations.
 
 
