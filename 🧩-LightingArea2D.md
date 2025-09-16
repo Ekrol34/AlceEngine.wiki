@@ -1,5 +1,3 @@
-# 🧩 LightingArea2D 
-
 The ```LightingArea2D``` component defines a 2D lighting area that can be attached to a ```GameObject```. It allows controlling the size, position offset, opacity, and color of the lighting area, and manages a set of light sources within it.
 
 This component is useful for 2D lighting systems, fog effects, localized illumination, and dynamic light areas that follow objects in the scene.
