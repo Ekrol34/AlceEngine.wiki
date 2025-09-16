@@ -1,5 +1,3 @@
-# 🧩 LightMesh2D
-
 The ```LightMesh2D``` component defines a 2D light mesh that can be attached to a ```GameObject```. It allows representing light areas using different shapes (rectangle, circle, or polygon), controlling their offset relative to the object, and managing the mesh configuration.
 
 It is useful for 2D lighting systems, light masks, visual collision outlines, or any effect that requires a customizable light shape.
