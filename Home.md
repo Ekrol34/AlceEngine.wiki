@@ -14,7 +14,7 @@ Here you’ll find detailed information about:
 * __Tools and CLIs__ – documentation on the additional utilities provided with the engine.
 * __Tutorials and Guides__ – step-by-step resources to help you get started and go further.
     </td>
-    <td width="40%"  valign="top">
+    <td width="40%"  valign="center">
       <p align="center">
         <img src="https://uploads2.wikiart.org/images/matthias-stom/young-man-reading-by-candle-light(1).jpg" width="317" height="255">
       </p>
