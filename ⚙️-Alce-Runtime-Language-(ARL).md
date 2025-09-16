@@ -28,204 +28,168 @@ change to mainScene;
 ```
 
 
-## Command List
+# Command List
 
-### help
+## help
 
 Displays help information about available commands.
 
->  help <command\>
+>  ```help <command\>```
 
 Example:
-```
+```cpp
 help set
 ```
 
----
-
-### system
+## system
 
 Displays system information such as OS version, CPU, GPU, RAM, and DirectX version.
 
->  system
+>  ```system```
 
----
-
-### screen
+## screen
 
 Displays information about the current screen.
 
->  screen
+>  ```screen```
 
----
-
-### window
+## window
 
 Displays information about the current application window.
 
->  window
+>  ```window```
 
----
-
-### stop
+## stop
 
 Pauses the current scene.
 
->  stop
+>  ```stop```
 
----
-
-### play
+## play
 
 Resumes the current scene.
 
->  play
+>  ```play```
 
----
-
-### exit
+## exit
 
 Exits the application.
 
->  exit
+>  ```exit```
 
----
-
-### switch
+## switch
 
 Toggles between development and production modes.
 
->  switch
+>  ```switch```
 
----
-
-### list
+## list
 
 Lists all game objects in the current scene.
 
->  list
+>  ```list```
 
----
-
-### standby
+## standby
 
 Enables or disables standby mode.
 
->  standby <on|off>
+>  ```standby <on|off>```
 
 Example:
 ```
 standby on
 ```
 
----
-
-### scene
+## scene
 
 Displays the name of the current scene.
 
->  scene
+>  ```scene```
 
----
-
-### grid
+## grid
 
 Sets the grid scale of the current scene.
 
->  grid <value\>
+>  ```grid <value>```
 
 Example:
 ```
 grid 10
 ```
 
----
-
-### has
+## has
 
 Checks if a game object with a specific alias exists in the current scene.
 
->  has <alias\>
+>  ```has <alias>```
 
 Example:
 ```
 has player1
 ```
 
----
-
-### change
+## change
 
 Changes the current scene.
 
->  change to <scene_name\>
+>  ```change to <scene_name>```
 
 Example:
 ```
 change to MainMenu
 ```
 
----
-
-### add
+## add
 
 Adds a new game object to the scene using a factory creator.
 
->  add <creator\> <alias\>
+>  ```add <creator> <alias>```
 
 Example:
 ```
 add Enemy enemy1
 ```
 
----
-
-### set
+## set
 
 Sets a property of a game object.
 
->  set <alias\> <field\> <value\>
+>  ```set <alias> <field> <value>```
 
 Example:
 ```
 set enemy1 health 100
 ```
 
----
-
-### get
+## get
 
 Retrieves a property value of a game object.
 
->  get <alias\> <field\>
+>  ```get <alias> <field>```
 
 Example:
 ```
 get enemy1 health
 ```
 
----
-
-### delete
+## delete
 
 Deletes a game object from the scene.
 
->  delete <alias\>
+>  ```delete <alias>```
 
 Example:
 ```
 delete enemy1
 ```
 
----
-
-### enable
+## enable
 
 Enables a game object or component.
 
-> enable object <alias\>
+> ```enable object <alias>```
 
-> enable component <componentId\> from <alias\>
+> ```enable component <componentId> from <alias>```
 
 Example:
 ```
@@ -234,15 +198,13 @@ enable object enemy1
 enable component SpriteRenderer from enemy1
 ```
 
----
-
-### disable
+## disable
 
 Disables a game object or component.
 
-> disable object <alias\>
+> ```disable object <alias>```
 
-> disable component <componentId\> from <alias\>
+> ```disable component <componentId> from <alias>```
 
 Example:
 ```
