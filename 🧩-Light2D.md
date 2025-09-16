@@ -1,5 +1,3 @@
-# 🧩 Light2D
-
 The ```Light2D``` component represents a 2D light source that can be attached to a GameObject. It supports two types of lights: radial (omnidirectional) and directed (spotlight). The component allows controlling light color, intensity, range, beam angle, and fade behavior.
 
 It is useful for 2D lighting systems, dynamic illumination, and visual effects in games or simulations.
