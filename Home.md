@@ -39,6 +39,10 @@ Here you’ll find detailed information about:
 * [TextRenderer](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TextRenderer)
 * [TileMap](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TileMap)
 
+### 🔷 Modules:
+
+* [Audio](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Audio)
+
 ### ⚙️ CLI:
 
 * [Alce Command Line Interface (Alce CLI)](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Command-Line-Interface-(CLI))
