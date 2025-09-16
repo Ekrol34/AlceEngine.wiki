@@ -1,5 +1,7 @@
 # 📖 Welcome to the AlceEngine wiki!
 
+Here you’ll find detailed information about the engine, its components, and how to use them.
+
 ## 🧩 Components:
 
 * [Animation2D](https://github.com/Ekrol34/AlceEngine/wiki/Animation2D)
