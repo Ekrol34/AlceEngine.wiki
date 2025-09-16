@@ -1,4 +1,3 @@
-# 🧩 TileMap
 > [This component is designed exclusively for tilemaps exported from PyxelEdit.](https://pyxeledit.com/)
 
 The ```TileMap``` component provides tile-based rendering for a ```GameObject```.
