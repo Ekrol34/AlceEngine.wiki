@@ -1,5 +1,3 @@
-# 🧩 SpriteRenderer
-
 The ```SpriteRenderer``` component is responsible for drawing 2D images (sprites) in the scene. It serves as the link between a GameObject's transform (position, rotation, scale) and the visual representation displayed on screen.
 
 A SpriteRenderer manages one or more textures, allows dynamically switching between them, and controls rendering details such as smoothing. It is typically used for any game entity that requires a visual appearance.
