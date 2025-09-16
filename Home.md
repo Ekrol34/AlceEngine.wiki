@@ -23,4 +23,4 @@ Here you’ll find detailed information about the engine, its components, and ho
 
 ## 📘 Tutorials:
 
-* [Alce Engine Environment Setup Tutorial](https://github.com/Ekrol34/AlceEngine/wiki/Alce-Engine-Environment-Setup-Tutorial)
+* [Alce Engine Environment Setup](https://github.com/Ekrol34/AlceEngine/wiki/Alce-Engine-Environment-Setup-Tutorial)
