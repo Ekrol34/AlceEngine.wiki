@@ -1,4 +1,4 @@
-# 📖 Welcome to the AlceEngine wiki!
+# 📖 Welcome to the Alce Engine official wiki!
 
 Here you’ll find detailed information about the engine, its components, and how to use them.
 
@@ -18,8 +18,8 @@ Here you’ll find detailed information about the engine, its components, and ho
 
 ## ⚙️ CLI:
 
-* [Alce Command Line Interface (Alce CLI)](https://github.com/gabrielbeguren/AlceEngine/wiki/Alce-Command-Line-Interface-(CLI))
-* [Alce Runtime Language (ARL)](https://github.com/gabrielbeguren/AlceEngine/wiki/Alce-Runtime-Language-(ARL))
+* [Alce Command Line Interface (Alce CLI)](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Command-Line-Interface-(CLI))
+* [Alce Runtime Language (ARL)](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Runtime-Language-(ARL))
 
 ## 📘 Tutorials:
 
