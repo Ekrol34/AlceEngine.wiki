@@ -1,12 +1,10 @@
-# 🧩 Camera
-
 The ```Camera``` component represents a 2D view that can be attached to a ```GameObject```. It manages the visible area of the scene, allowing control over zoom, viewport, and smoothing of camera movement.
 
 It is useful for following GameObjects, creating dynamic views, and controlling the portion of the scene visible to the player.
 
 ## Behaviour
 
-The ```Camera``` automatically updates its view based on the ```GameObject```’s transform. The camera smoothly interpolates its position towards the target using the ```smoothFactor``` property, allowing for smooth following of moving objects. Zoom and viewport settings immediately affect how the scene is rendered. The camera size and bounds are recalculated whenever the window size or viewport changes.
+The ```Camera``` automatically updates its view based on the GameObject’s transform. The camera smoothly interpolates its position towards the target using the ```smoothFactor``` property, allowing for smooth following of moving objects. Zoom and viewport settings immediately affect how the scene is rendered. The camera size and bounds are recalculated whenever the window size or viewport changes.
 
 ## Parameters
 
