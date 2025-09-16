@@ -4,17 +4,17 @@ Here you’ll find detailed information about the engine, its components, and ho
 
 ## 🧩 Components:
 
-* [Animation2D](https://github.com/Ekrol34/AlceEngine/wiki/Animation2D)
-* [Camera](https://github.com/Ekrol34/AlceEngine/wiki/Camera)
-* [ParticleSystem](https://github.com/Ekrol34/AlceEngine/wiki/ParticleSystem)
-* [Raycast2D](https://github.com/Ekrol34/AlceEngine/wiki/Raycast2D)
-* [Rigidbody2d](https://github.com/Ekrol34/AlceEngine/wiki/Rigidbody2d)
-* [SpriteRenderer](https://github.com/Ekrol34/AlceEngine/wiki/SpriteRenderer)
-* [Light2D](https://github.com/Ekrol34/AlceEngine/wiki/Light2D)
-* [LightMesh2D](https://github.com/Ekrol34/AlceEngine/wiki/LightMesh2D)
-* [LightingArea2D](https://github.com/Ekrol34/AlceEngine/wiki/LightingArea2D)
-* [TileMap](https://github.com/Ekrol34/AlceEngine/wiki/TileMap)
-* [TextRenderer](https://github.com/Ekrol34/AlceEngine/wiki/TextRenderer)
+* [Animation2D](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-Animation2D)
+* [Camera](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-Camera)
+* [Light2D](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-Light2D)
+* [LightingArea2D](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-LightingArea2D)
+* [LightMesh2D](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-LightMesh2D)
+* [ParticleSystem](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-ParticleSystem)
+* [Raycast2D](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-Raycast2D)
+* [Rigidbody2d](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-Rigidbody2D)
+* [SpriteRenderer](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-SpriteRenderer)
+* [TextRenderer](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TextRenderer)
+* [TileMap](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TileMap)
 
 ## ⚙️ CLI:
 
