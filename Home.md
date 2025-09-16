@@ -1,6 +1,6 @@
 # 📖 Welcome to the Alce Engine official wiki!
 
-<table border="0">
+<table border="0"  style="border-collapse: collapse; border: none!important;">
   <tr>
     <td width="60%"  valign="top">
       This wiki is the official documentation library of AlceEngine, designed to serve as a central reference point for both users and contributors. Whether you’re looking to understand the internals of the engine, explore its features.<br><br>
