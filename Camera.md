@@ -1,6 +1,6 @@
 # 🧩 Camera
 
-The ```Camera``` component represents a 2D camera that can be attached to a ```GameObject```. It manages the visible area of the scene, allowing control over zoom, viewport, and smoothing of camera movement.
+The ```Camera``` component represents a 2D view that can be attached to a ```GameObject```. It manages the visible area of the scene, allowing control over zoom, viewport, and smoothing of camera movement.
 
 It is useful for following GameObjects, creating dynamic views, and controlling the portion of the scene visible to the player.
 
