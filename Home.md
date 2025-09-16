@@ -1,6 +1,27 @@
 # 📖 Welcome to the Alce Engine official wiki!
 
-This wiki is the official documentation library of AlceEngine, designed to serve as a central reference point for both users and contributors. Whether you’re looking to understand the internals of the engine, explore its features, or learn how to integrate it into your projects, this is the place to start.
+<table border="0">
+  <tr>
+    <td width="60%"  valign="top">
+      This wiki is the official documentation library of AlceEngine, designed to serve as a central reference point for both users and contributors. Whether you’re looking to understand the internals of the engine, explore its features.<br><br>
+  
+  
+
+Here you’ll find detailed information about:
+  
+* __Components and Modules__ – in-depth explanations of the engine’s building blocks.
+* __API Reference__: a high-level overview of how to work with AlceEngine.
+* __Tools and CLIs__ – documentation on the additional utilities provided with the engine.
+* __Tutorials and Guides__ – step-by-step resources to help you get started and go further.
+    </td>
+    <td width="40%"  valign="top">
+      <p align="center">
+        <img src="https://uploads2.wikiart.org/images/matthias-stom/young-man-reading-by-candle-light(1).jpg" width="317" height="255">
+      </p>
+    </td>
+  </tr>
+</table>
+
 
 ## Index
 
