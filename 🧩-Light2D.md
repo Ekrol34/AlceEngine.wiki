@@ -31,7 +31,7 @@ beamAngle	float	The angle of the light beam, only used for Radial lights.
 
 * ```Color color```: The color of the light. Default is white.
 
-## Constructors
+# Constructors
 
 ### Default Constructor
 ```cpp
