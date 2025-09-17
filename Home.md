@@ -60,6 +60,7 @@ Here you’ll find detailed information about:
 
 * [Audio](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Audio)
 * [Chrono](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Chrono)
+* [Color](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Color)
 </p>
 </td>
 <td>
