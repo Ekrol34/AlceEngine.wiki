@@ -170,7 +170,7 @@ Gets or sets the volume for all sounds in the channel.
 
 Parameters (```SetVolume```):
 
-* ``volume```: Desired volume level (≥ 0).
+* ```volume```: Desired volume level (≥ 0).
 
 ## IsPlaying
 ```cpp
