@@ -3,7 +3,7 @@ It supports rich text formatting (bold, italic, underline, strike-through, and i
 
 Unlike raw SFML ```sf::Text```, ```TextRenderer``` integrates directly with the engine’s component system and synchronizes its position with the owning ```GameObject```’s Transform.
 
-## Behaviour
+# Behaviour
 
 The ```TextRenderer``` component handles the full pipeline of displaying text inside the game window:
 
@@ -49,7 +49,7 @@ By default, TextRenderer does not apply scaling from the Transform, since text s
 
 * ```Vector2 offset```: positional adjustment that shifts an element (or group of elements) by a specified distance from its original location without altering its alignment.
 
-## Constructors
+# Constructors
 
 ### Default Constructor
 ```cpp
