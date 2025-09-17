@@ -2,7 +2,7 @@ The ```Camera``` component represents a 2D view that can be attached to a ```Gam
 
 It is useful for following GameObjects, creating dynamic views, and controlling the portion of the scene visible to the player.
 
-## Behaviour
+# Behaviour
 
 The ```Camera``` automatically updates its view based on the GameObject’s transform. The camera smoothly interpolates its position towards the target using the ```smoothFactor``` property, allowing for smooth following of moving objects. Zoom and viewport settings immediately affect how the scene is rendered. The camera size and bounds are recalculated whenever the window size or viewport changes.
 
@@ -16,7 +16,7 @@ The ```Camera``` automatically updates its view based on the GameObject’s tran
 
 * ```Vector2 size```: Size of the camera view in pixels, calculated from the window size and viewport.
 
-## Constructors
+# Constructors
 
 ### Default Constructor
 ```cpp
