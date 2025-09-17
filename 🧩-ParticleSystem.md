@@ -2,7 +2,7 @@ The ```ParticleSystem``` component manages the emission, update, and destruction
 It defines when and where particles are spawned, and applies a user-defined configuration function (behavior lambda) to each one.
 Typical use cases include explosions, fire, smoke, sparks, or magical effects.
 
-## Behaviour
+# Behaviour
 
 When ```Emit``` is active, the system periodically spawns new particles inside the defined ```emitArea```.
 Each new particle is configured using the provided behavior lambda, then added to the scene and updated every frame.
@@ -11,7 +11,7 @@ Particles automatically expire once their lifetime ends, at which point they are
 
 A debug visualization is also available, rendering the emission area as an outline in the scene.
 
-## Constructors
+# Constructors
 
 ### Default Constructor
 ```cpp
@@ -20,7 +20,7 @@ ParticleSystem()
 
 Creates a new ```ParticleSystem``` with no emission. Emission begins only after Emit is called.
 
-## Fields
+# Fields
 
 * ```Time delay```: Interval between consecutive particle emissions.
 
