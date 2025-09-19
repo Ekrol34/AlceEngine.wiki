@@ -3,16 +3,11 @@
 <table border="0"  style="border-collapse: collapse; border: none!important;">
   <tr>
     <td width="60%"  valign="top">
-      This wiki is the official documentation library of AlceEngine, designed to serve as a central reference point for both users and contributors.<br><br>
-  
-  
+Welcome to the official AlceEngine documentation! This wiki is designed to be your central hub for everything related to the engine. Whether you’re just getting started or contributing to its development, you’ll find everything you need in one place.<br/><br/>
 
-Here you’ll find detailed information about:
-  
-* __Components and Modules__ – in-depth explanations of the engine’s building blocks.
-* __API Reference__: a high-level overview of how to work with AlceEngine.
-* __Tools and CLIs__ – documentation on the additional utilities provided with the engine.
-* __Tutorials and Guides__ – step-by-step resources to help you get started and go further.
+Inside, you’ll discover detailed explanations of components and modules, the core building blocks that make the engine tick. You’ll also find a practical overview of the API, showing you how to work with AlceEngine effectively and take advantage of its features.<br/><br/>
+
+There are also step-by-step tutorials and guides to help you get up and running quickly. Whether you want to complete simple tasks or dive deeper into more advanced features, these guides will support you every step of the way.
     </td>
     <td width="40%"  valign="center">
       <p align="center">
