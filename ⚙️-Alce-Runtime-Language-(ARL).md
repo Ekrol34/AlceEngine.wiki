@@ -1,7 +1,7 @@
 ARL is a lightweight, human-readable command language designed for dynamic scene development and modification during runtime. It allows you to make real-time changes without the need for recompilation, streamlining iterative workflows in applications such as game development or interactive simulations.
 
 
-## Syntax
+# Syntax
 
 Commands can be executed un group using semicolons as separators:
 
@@ -11,7 +11,7 @@ You can also write comments, just like in other languages, there are 2 ways to d
 * Single line comments with ```//``` or ```#```.
 * Multiple line comments with ```/* */```.
 
-- **Example:**
+**Example:**
 ```
 /*
 This is an example of an ARL Script 
