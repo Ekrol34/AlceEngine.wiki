@@ -21,16 +21,19 @@ There are also step-by-step tutorials and guides to help you get up and running 
 ## Index
 
 <table width="100%">
-<th width="25%">
+<th width="20%">
 🧩 Components
 </th>
-<th width="25%">
+<th width="20%">
+📇 UI Elements
+</th>
+<th width="20%">
 🔷 Modules
 </th>
-<th width="25%">
+<th width="20%">
 ⚙️ CLI
 </th>
-<th width="25%">
+<th width="20%">
 📘 Tutorials
 </th>
 <tr>
@@ -48,6 +51,12 @@ There are also step-by-step tutorials and guides to help you get up and running 
 * [SpriteRenderer](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-SpriteRenderer)
 * [TextRenderer](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TextRenderer)
 * [TileMap](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%A7%A9-TileMap)
+</p>
+</td>
+<td>
+<p align="center">
+
+* [Text](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%93%87-Text)
 </p>
 </td>
 <td>
