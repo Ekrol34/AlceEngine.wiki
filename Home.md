@@ -65,6 +65,9 @@ There are also step-by-step tutorials and guides to help you get up and running 
 * [Audio](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Audio)
 * [Chrono](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Chrono)
 * [Color](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Color)
+* [Debug](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Debug)
+* [Input](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Input)
+* [Storage](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Storage)
 </p>
 </td>
 <td>
