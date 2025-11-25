@@ -28,7 +28,7 @@ There are also step-by-step tutorials and guides to help you get up and running 
 📇 UI Elements
 </th>
 <th width="16.6%">
-🔷 Modules
+📦 Modules
 </th>
 <th width="16.6%">
 🛠️ Utils
