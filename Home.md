@@ -21,19 +21,22 @@ There are also step-by-step tutorials and guides to help you get up and running 
 ## Index
 
 <table width="100%">
-<th width="20%">
+<th width="16.6%">
 🧩 Components
 </th>
-<th width="20%">
+<th width="16.6%">
 📇 UI Elements
 </th>
-<th width="20%">
+<th width="16.6%">
 🔷 Modules
 </th>
-<th width="20%">
+<th width="16.6%">
+🛠️ Utils
+</th>
+<th width="16.6%">
 ⚙️ CLI
 </th>
-<th width="20%">
+<th width="16.6%">
 📘 Tutorials
 </th>
 <tr>
@@ -68,6 +71,13 @@ There are also step-by-step tutorials and guides to help you get up and running 
 * [Debug](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Debug)
 * [Input](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Input)
 * [Storage](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Storage)
+</p>
+</td>
+<td>
+<p align="center">
+
+* [Json](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%9B%A0%EF%B8%8F-Json)
+
 </p>
 </td>
 <td>
