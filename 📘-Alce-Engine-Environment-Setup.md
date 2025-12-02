@@ -19,8 +19,7 @@ In order to compile the project along with the Alce Engine CLI, you'll need the 
 
 Start by installing MSYS2 following the instructions on its [website](https://www.msys2.org/). 
 
-<img src="./../resources/setup/setup_12.png" width="600px">
-
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_12.png" width="600px">
 
 Once the program is installed, launch it and run the following command within the integrated terminal:
 
@@ -50,19 +49,19 @@ Copy the path of the folder ```C:\msys64\mingw32\bin``` and open the system vari
 
 The easiest way to do this is by typing "environment variable" into your Windows Search bar and clicking “Edit the system environment variables.”
 
-<img src="./../resources/setup/setup_1.png" width="450px">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_1.png" width="450px">
 
 Once you’re in the “Advanced” tab, click on “Environment Variables...”
 
-<img src="./../resources/setup/setup_2.png" width="450px">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup/setup_2.png" width="450px">
 
 In the "System Variables" section, select the "Path" variable and click "Edit."
 
-<img src="./../resources/setup/setup_3.png" width="450px">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_3.png" width="450px">
 
 A new tab will open, click on "New" and paste the path.
 
-<img src="./../resources/setup/setup_4.png" width="450px"> 
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_4.png" width="450px"> 
 
 Once the changes are saved, open a new terminal (if you had one open before the previous process, close it as it may not yet recognize the commands) and run the following commands to verify the correct installation of the compiler:
 
@@ -91,7 +90,7 @@ git clone https://github.com/ekrol34/AlceEngine
 
 If, on the other hand, you don't have Git installed (though we highly recommend it), you can also download the source code as a zip file from the GitHub interface.
 
-<img src="./../resources/setup/setup_5.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_5.png">
 
 # Step 3: Setup Development Environment
 
@@ -108,16 +107,16 @@ Once installed, you could start coding, but there's still room to enhance the us
 To begin, open Visual Studio Code and navigate to the left margin of the window. Click on the following icon.
 
 <center>
-    <img src="./../resources/setup/setup_6.png">
+    <img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup/setup_6.png">
 </center>
 
 Once the extensions bar is open, we'll install the following extensions:
 
 ## C/C++ and C/C++ Extension Pack
 
-<img src="./../resources/setup/setup_7.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_7.png">
 <hr>
-<img src="./../resources/setup/setup_8.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_8.png">
 
 
 These extensions are probably the most important ones as they provide IntelliSense for C++, essential for developing under optimal conditions and anticipating errors.
@@ -126,20 +125,20 @@ It also provides the ability to execute code from a small button located at the 
 
 ## Path Intellisense
 
-<img src="./../resources/setup/setup_9.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_9.png">
 
 This extension facilitates handling paths for any programming language thanks to its IntelliSense specifically dedicated to this task.
 
 ## Todo Tree
 
-<img src="./../resources/setup/setup_10.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_10.png">
 
 
 This extension is very useful for visualizing all the TODO comments in our project in a small diagram. If you're not aware, it's quite common to use these comments in software development to indicate pending tasks or sections awaiting review. If your project is of significant size, it's quite likely that you'll end up with dozens of these comments and consequently forget about them. This extension is quite useful for keeping your code up to date!
 
 ## Material Icon Theme
 
-<img src="./../resources/setup/setup_11.png">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_11.png">
 
 
 This extension provides dedicated icons in the navigation bar. It doesn't affect the code itself, but it does facilitate the visualization of the project structure in that bar. Consider using this extension not only for your Alce Engine projects but also for any other external projects: Angular, React, Unity, etc.
