@@ -53,7 +53,7 @@ The easiest way to do this is by typing "environment variable" into your Windows
 
 Once you’re in the “Advanced” tab, click on “Environment Variables...”
 
-<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup/setup_2.png" width="450px">
+<img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_2.png" width="450px">
 
 In the "System Variables" section, select the "Path" variable and click "Edit."
 
