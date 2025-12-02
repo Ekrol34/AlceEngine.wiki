@@ -107,7 +107,7 @@ Once installed, you could start coding, but there's still room to enhance the us
 To begin, open Visual Studio Code and navigate to the left margin of the window. Click on the following icon.
 
 <center>
-    <img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup/setup_6.png">
+    <img src="https://raw.githubusercontent.com/Ekrol34/AlceEngine/refs/heads/main/Documentation/resources/setup/setup_6.png">
 </center>
 
 Once the extensions bar is open, we'll install the following extensions:
