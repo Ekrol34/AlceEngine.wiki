@@ -85,8 +85,8 @@ There are also step-by-step tutorials and guides to help you get up and running 
 <td>
 <p align="center">
 
-* [Alce Command Line Interface (Alce CLI)](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Command-Line-Interface-(CLI))
-* [Alce Runtime Language (ARL)](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Runtime-Language-(ARL))
+* [Alce CLI](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Command-Line-Interface-(CLI))
+* [Alce ARL](https://github.com/Ekrol34/AlceEngine/wiki/%E2%9A%99%EF%B8%8F-Alce-Runtime-Language-(ARL))
 </p>
 </td>
 
