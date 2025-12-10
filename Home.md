@@ -59,6 +59,9 @@ There are also step-by-step tutorials and guides to help you get up and running 
 <td>
 <p align="center">
 
+* [Animation](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%93%87-Animation)
+* [Button](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%93%87-Button)
+* [Image](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%93%87-Image)
 * [Text](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%93%87-Text)
 </p>
 </td>
