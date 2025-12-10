@@ -7,7 +7,7 @@ Welcome to the official AlceEngine documentation! This wiki is designed to be yo
 
 Inside, you’ll discover detailed explanations of components and modules, the core building blocks that make the engine tick. You’ll also find a practical overview of the API, showing you how to work with AlceEngine effectively and take advantage of its features.<br/><br/>
 
-There are also step-by-step tutorials and guides to help you get up and running quickly. Whether you want to complete simple tasks or dive deeper into more advanced features, these guides will support you every step of the way.
+There are also tutorials and guides to help you get up and running quickly. Whether you want to complete simple tasks or dive deeper into more advanced features, these guides will support you every step of the way.
     </td>
     <td width="40%"  valign="center">
       <p align="center">
