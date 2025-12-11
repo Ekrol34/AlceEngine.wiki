@@ -1,4 +1,3 @@
-
 The ```Image``` UI element displays a 2D texture inside the UI system.
 It allows loading multiple textures, switching between them dynamically, enabling or disabling smoothing, and applying transform-based positioning, scaling, and rotation inherited from UIElement.
 
@@ -19,6 +18,14 @@ Because the component inherits all transform-related fields from ```UIElement```
 * ```String currentTexture```: Name of the texture currently applied to the sprite.
 
 * ```Vector2 originOffset```: Optional position offset added to the sprite’s origin. Useful for fine-tuning alignment.
+
+* ```float borderWidth```: Thickness of the box outline (0 = no outline).
+
+* ```Color borderColor```: Color of the box outline.
+
+* ```Color backgroundColor```: Fill color of the box.
+
+* ```float borderRadius```: Corner roundness; if > 0 the box is drawn with rounded corners.
 
 # Constructors
 ```cpp
