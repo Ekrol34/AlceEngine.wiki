@@ -68,12 +68,12 @@ There are also tutorials and guides to help you get up and running quickly. Whet
 <td>
 <p align="center">
 
-* [Audio](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Audio)
-* [Chrono](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Chrono)
-* [Color](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Color)
-* [Debug](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Debug)
-* [Input](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Input)
-* [Storage](https://github.com/Ekrol34/AlceEngine/wiki/%F0%9F%94%B7-Storage)
+* [Audio](https://github.com/Ekrol34/AlceEngine/wiki/📦-Audio)
+* [Chrono](https://github.com/Ekrol34/AlceEngine/wiki/📦-Chrono)
+* [Color](https://github.com/Ekrol34/AlceEngine/wiki/📦-Color)
+* [Debug](https://github.com/Ekrol34/AlceEngine/wiki/📦-Debug)
+* [Input](https://github.com/Ekrol34/AlceEngine/wiki/📦-Input)
+* [Storage](https://github.com/Ekrol34/AlceEngine/wiki/📦-Storage)
 </p>
 </td>
 <td>
