@@ -1,13 +1,14 @@
-# 📖 Welcome to the Alce Engine official wiki!
+# Welcome to the Alce Engine official wiki!
 
 <table border="0"  style="border-collapse: collapse; border: none!important;">
   <tr>
     <td width="60%"  valign="top">
-Welcome to the official AlceEngine documentation! This wiki is designed to be your central hub for everything related to the engine. Whether you’re just getting started or contributing to its development, you’ll find everything you need in one place.<br/><br/>
+Welcome to the AlceEngine documentation. This is the central reference for everything related to the engine (whether you're just getting started or actively contributing to its development).
 
-Inside, you’ll discover detailed explanations of components and modules, the core building blocks that make the engine tick. You’ll also find a practical overview of the API, showing you how to work with AlceEngine effectively and take advantage of its features.<br/><br/>
+---
 
-There are also tutorials and guides to help you get up and running quickly. Whether you want to complete simple tasks or dive deeper into more advanced features, these guides will support you every step of the way.
+Here you'll find detailed breakdowns of the engine's components and modules, a practical API overview covering how to work with AlceEngine and make the most of its features, and tutorials and guides ranging from quick-start tasks to more advanced workflows.
+Everything you need should be here. If it isn't, that's probably a gap worth filing.
     </td>
     <td width="40%"  valign="center">
       <p align="center">
